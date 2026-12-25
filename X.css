@@ -1,37 +1,121 @@
+/* colour codes {#6a7cb3}, text-shadow: 1px 3px rgb(243, 191, 191); , #DCEEFF */
+
 .head{
-  text-shadow: 4px 3px grey;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  text-shadow: 1px 3px rgb(243, 191, 191);
   font-size: 50px;
   font-weight: bold;
   text-align: center;
-  background-color: royalblue
+  text-decoration: underline;
+  font-family: meriweather;
 }
 
-.notice{
-  text-align: right;
+.text{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
   font-size: 15px;
-  font-weight: bold;
-  border-width: thick;
-  border-left: 6px blue;
-  border-right: 6px red;
-  background-color: white;
-  border-style: inset;
+  font-weight: semi-bold;
+  font-family: Inter;
+  font-style: italic;
+
+}
+
+.subhead{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 850px; 
+  border: 3px solid;
+  border-style: ridge;
+  border-color: rgb(27, 34, 48);
+  font-size: 15px;
+  font-weight: light;
+  text-align: left;
+  background-color: #6a7cb3
+}
+
+.notice {
+  line-height: 1.8;
+  padding: 12px 15px;
+  border-radius: 4px;
+  color: rgb(33, 33, 58);
+  font-size: 17px;
+  margin-left: 6px;
+  vertical-align: middle;
+  transition: color 0.3s ease;
+}
+
+.notice:hover {
+  box-shadow: 3px 3px 8px rgba(0, 0, 128, 0.12);
+}
+
+.notice:hover i {
+  color: #2563EB;
 }
 
 body{
-  background-color: lightblue;
+  background-color: #DCEEFF;
 }
 
 .linux{
-  background-color: rgb(239, 200, 23);
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border: 8px solid;
+  border-style: rounded;
+  border-color: #6B9ACB;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  border-width: 5px;
+  background-color: rgb(184, 223, 65);
   font-family: sans-serif;
+  padding: 10px;
 }
 
+/* #0184fe */
 .python{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px; 
+  border: 8px solid;
+  border-style: rounded;
+  border-color: #6B9ACB;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  border-width: 5px;
   background-color: #0184fe;
-  font-family: Comic Sans MS
+  font-family: sans-serif;
+  padding: 10px;
 
 }
 
 .rasp{
-  background-color: #db3f0a
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-right: 10px; 
+  border: 8px solid;
+  border-style: rounded;
+  border-color: #568568;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  border-width: 5px;
+  background-color: #B5D6BE;
+  font-family: sans-serif;
+  padding: 10px;
+  color: #244B37;
+
 }
